@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "git-archaeologist"
+version = "0.1.0"
+description = "Read a git repository's history like a story: bus factor, risky files and rewrite eras."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = []
+keywords = ["git", "analytics", "bus-factor", "code-health", "cli"]
+
+[project.scripts]
+git-archaeologist = "git_archaeologist.cli:main"
+git-archaeologist-web = "git_archaeologist.web:main"
+
+[tool.setuptools]
+packages = ["git_archaeologist"]
