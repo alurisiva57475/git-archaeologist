@@ -1,4 +1,4 @@
-# Git-Archaeologist
+﻿# Git-Archaeologist
 
 Point it at any git repository and it tells you the **story** of the codebase:
 
@@ -25,7 +25,7 @@ HTML report (inline SVG, no external assets) or raw JSON.
 ## Quick start: the web page
 
 ```bash
-git clone https://github.com/<your-username>/git-archaeologist.git
+git clone https://github.com/alurisiva57475/git-archaeologist.git
 cd git-archaeologist
 python -m git_archaeologist.web
 ```
